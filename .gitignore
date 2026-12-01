@@ -1,0 +1,8 @@
+# Generated from the game: rebuilt locally, never committed.
+build/
+__pycache__/
+*.pyc
+# ROM images: your own, never committed.
+*.rom
+original/
+*.dsk
